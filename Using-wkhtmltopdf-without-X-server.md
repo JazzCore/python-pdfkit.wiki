@@ -13,6 +13,6 @@ To install `wkhtmltopdf` in a Debian/Ubuntu server, follow this steps(as root):
     ln -s /usr/bin/wkhtmltopdf.sh /usr/local/bin/wkhtmltopdf
     wkhtmltopdf http://www.google.com output.pdf
 
-_Note: Docker Ubuntu 16.04 &mdash; Remove the `-e` argument on the `echo` command._
+_Note: Docker Ubuntu 16.04 & Ansible &mdash; Remove the `-e` argument on the `echo` command._
 
 Reference: [Installing wkhtmltopdf on Ubuntu Server 12.04](http://fedir.github.io/web/blog/2013/09/25/install-wkhtmltopdf-on-ubuntu/)
