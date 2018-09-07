@@ -14,4 +14,4 @@ To install `wkhtmltopdf` in a Debian/Ubuntu server, follow this steps(as root):
     wkhtmltopdf http://www.google.com output.pdf
 
 
-Reference: [Installing wkhtmltopdf on Ubuntu Server 12.04](http://fedir.github.io/web/blog/2013/09/25/install-wkhtmltopdf-on-ubuntu/)
+Reference: [Installing wkhtmltopdf on Ubuntu Server 12.04](http://fedir.github.io/web/blog/2013/09/25/install-wkhtmltopdf-on-ubuntu)
