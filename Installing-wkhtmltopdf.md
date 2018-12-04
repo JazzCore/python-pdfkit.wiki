@@ -8,6 +8,10 @@ Download the static binary for your architecture at the [wkhtmltopdf downloads l
 
 `apt-get install wkhtmltopdf`
 
+### Fedora / RHEL / CentOS
+
+`yum install wkhtmltopdf`
+
 ## Windows
 
 Download the installer from the [wkhtmltopdf downloads list](http://wkhtmltopdf.org/downloads.html) and add folder with wkhtmltopdf binary to PATH.
