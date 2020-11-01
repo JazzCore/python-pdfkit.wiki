@@ -1,6 +1,7 @@
 Visit the [wkhtmltopdf home page](http://wkhtmltopdf.org/).
 
 ## Linux
+##
 
 Download the static binary for your architecture at the [wkhtmltopdf downloads list](http://wkhtmltopdf.org/downloads.html), extract the file to a directory that is in your PATH, such as /opt or /usr/local/bin and run from there.
 
